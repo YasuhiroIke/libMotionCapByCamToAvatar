@@ -1,0 +1,7 @@
+{
+    "name": "LibMotionCap.Runtime",
+    "rootNamespace": "LibMotionCap",
+    "references": [
+        "Mediapipe.Runtime"
+    ]
+}

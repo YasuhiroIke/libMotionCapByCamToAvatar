@@ -1,0 +1,36 @@
+# Local recordings, landmark exports and model comparisons
+/PoseLabRecordings/
+/PoseCompare/
+
+# Unity caches, local settings and build output
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+/*_BurstDebugInformation_DoNotShip/
+
+# Generated IDE projects and machine-specific files
+/.vs/
+/.vscode/
+/.idea/
+/*.csproj
+/*.sln
+/*.slnx
+/*.user
+.DS_Store
+Thumbs.db
+
+# Local signing material and mobile builds
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+*.apk
+*.aab
+*.ipa
